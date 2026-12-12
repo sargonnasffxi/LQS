@@ -111,7 +111,7 @@ class LqsUtilModule : public CPPModule
 
             auto* const PChar = dynamic_cast<CCharEntity*>(PEntity);
 
-            if (PChar->getStorage(LOC_INVENTORY)->GetFreeSlotsCount() == 0)
+            if (PChar->getStorage(xi::Container::Inventory)->GetFreeSlotsCount() == 0)
             {
                 return false;
             }
